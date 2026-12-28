@@ -1,2 +1,2 @@
 # getyeservices
-GetYe Services professional website
+GetYeServices professional website
